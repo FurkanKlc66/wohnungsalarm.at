@@ -12,6 +12,7 @@
   <a class="logo" href="index.html">Wohnungsalarm <span>Österreich</span></a>
   <nav class="top" aria-label="Hauptnavigation">
     <a class="hide-sm" href="index.html#so-gehts">So geht&#39;s</a>
+    <a class="hide-sm" href="index.html#vorteile">Vorteile</a>
     <a class="hide-sm" href="index.html#preise">Preise</a>
     <a class="hide-sm" href="index.html#fragen">Fragen</a>
     <a href="index.html#kontakt">Kontakt</a>
@@ -21,12 +22,16 @@
 <section class="hero"><div class="wrap">
   <div>
     <h1>Freie Genossenschafts&shy;wohnungen – <em>sofort</em> aufs Handy.</h1>
-    <p class="lead">Wohnungsalarm prüft laufend die Angebote von rund 90 gemeinnützigen Bauvereinigungen in ganz Österreich. Passt eine neue Wohnung zu deiner Suche, bekommst du sofort eine Nachricht – mit Miete, Eigenmitteln, Zimmern, Fläche und dem Link zum Bauträger.</p>
+    <p class="lead">Wohnungsalarm prüft laufend die Angebote von über 90 gemeinnützigen Bauvereinigungen in ganz Österreich. Passt eine neue Wohnung zu deiner Suche, bekommst du sofort eine Nachricht – mit Miete, Eigenmitteln, Zimmern, Fläche und dem Link zum Bauträger.</p>
     <div class="badges">
       <a class="store" aria-disabled="true" role="link"><span><small>Bald im</small>App Store</span></a>
       <a class="store" aria-disabled="true" role="link"><span><small>Bald bei</small>Google Play</span></a>
     </div>
-    <p class="soon"><strong>1 Woche gratis testen.</strong> Die App erscheint in Kürze für iPhone und Android.</p>
+    <div class="voucher">
+      <div><small>Für Neukunden: 1 Woche gratis mit dem Code</small><code id="code">WOHNUNGSALARM10</code></div>
+      <button type="button" id="copy">Kopieren</button>
+    </div>
+    <p class="soon">In der App unter <strong>Profil → Gutscheincode</strong> eingeben. Die App erscheint in Kürze für iPhone und Android.</p>
   </div>
   <div class="phone" aria-hidden="true">
     <div class="bar">Wohnungsalarm <span>Österreich</span></div>
@@ -58,9 +63,22 @@
   </div>
 </div></section>
 
-<section><div class="wrap">
-  <h2>In allen 9 Bundesländern</h2>
-  <p class="sub">Liste, Karte mit Mietpreisen und Merkliste – für Mietwohnungen, Mietkauf und Eigentum gemeinnütziger Bauträger.</p>
+<section id="vorteile"><div class="wrap">
+  <h2>Deine Vorteile</h2>
+  <p class="sub">Wir suchen für dich – rund um die Uhr, in ganz Österreich.</p>
+  <div class="stats">
+    <div class="stat"><b>90+</b><span>Genossenschaften und gemeinnützige Bauträger</span></div>
+    <div class="stat"><b>24/7</b><span>automatisch im Einsatz – auch am Wochenende und in der Nacht</span></div>
+    <div class="stat"><b>3 Min.</b><span>tagsüber wird alle 3 Minuten nach neuen Wohnungen geschaut</span></div>
+    <div class="stat"><b>9</b><span>Bundesländer – von Wien bis Vorarlberg</span></div>
+  </div>
+  <ul class="pros">
+    <li><strong>Immer mit Miete.</strong> Keine „Preis auf Anfrage“-Anzeigen – du siehst Miete, Eigenmittel, Zimmer und Fläche auf einen Blick.</li>
+    <li><strong>Nur Wohnungen.</strong> Keine Büros, Geschäftslokale oder Stellplätze.</li>
+    <li><strong>Schneller als die anderen.</strong> Push-Nachricht, sobald eine passende Wohnung online geht.</li>
+    <li><strong>Liste und Karte.</strong> Wohnungen auf der Karte mit Mietpreisen, plus Merkliste.</li>
+    <li><strong>Direkt zum Bauträger.</strong> Ein Tipp öffnet das Originalangebot – keine Vermittlung, keine Provision.</li>
+  </ul>
   <div class="states">
     <span>Wien</span><span>Niederösterreich</span><span>Oberösterreich</span><span>Steiermark</span><span>Salzburg</span><span>Tirol</span><span>Kärnten</span><span>Vorarlberg</span><span>Burgenland</span>
   </div>
@@ -111,5 +129,8 @@
   <p>© 2026 Wohnungsalarm Österreich</p>
   <p><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a><a href="index.html#kontakt">Kontakt</a></p>
 </div></footer>
+<script>
+document.getElementById('copy').addEventListener('click',function(){var b=this;navigator.clipboard.writeText('WOHNUNGSALARM10').then(function(){b.textContent='Kopiert ✓';setTimeout(function(){b.textContent='Kopieren'},2000)})});
+</script>
 </body>
 </html>
