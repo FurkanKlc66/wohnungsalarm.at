@@ -1,7 +1,7 @@
 :root {
-  --accent: #b3122a;
-  --accent-dark: #8c0e21;
-  --accent-soft: #fbedef;
+  --accent: #cf3a1e;
+  --accent-dark: #a82d15;
+  --accent-soft: #fdeeea;
   --ink: #1a1a1a;
   --text: #3d3d3d;
   --muted: #5c5c5c;
@@ -31,7 +31,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 
 header.top { background: var(--white); border-bottom: 1px solid var(--border); }
 header.top .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 16px; }
-.logo { font-weight: 800; font-size: 19px; color: var(--ink); text-decoration: none; letter-spacing: -0.3px; }
+.logo { display: inline-flex; align-items: center; gap: 9px; font-weight: 800; font-size: 19px; color: var(--ink); text-decoration: none; letter-spacing: -0.3px; }
 .logo span { color: var(--accent); }
 nav.top a { color: var(--text); text-decoration: none; margin-left: 20px; font-size: 15px; font-weight: 600; }
 nav.top a:hover { color: var(--accent); }
@@ -131,3 +131,5 @@ footer p { margin: 0; }
 .pros li { position: relative; padding-left: 30px; }
 .pros li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 20px; height: 20px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-weight: 800; font-size: 13px; text-align: center; line-height: 20px; }
 @media (max-width: 760px) { .stats { grid-template-columns: 1fr 1fr; } .pros { grid-template-columns: 1fr; } }
+
+@media (max-width: 440px) { .logo span { display: none; } }
