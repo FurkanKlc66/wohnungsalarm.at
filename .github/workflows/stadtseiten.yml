@@ -1,0 +1,22 @@
+name: Stadtseiten aktualisieren
+on:
+  schedule:
+    - cron: '23 4 * * *'   # täglich ca. 5:23 / 6:23 Uhr Wien
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/stadtseiten.mjs
+      - name: Änderungen speichern
+        run: |
+          git config user.name "Wohnungsalarm"
+          git config user.email "dev@wohnungsalarm.invalid"
+          git add -A genossenschaftswohnung-* staedte.html sitemap.xml
+          git diff --cached --quiet || (git commit -m "Stadtseiten: Zahlen aktualisiert" && git push)

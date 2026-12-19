@@ -134,3 +134,19 @@ footer p { margin: 0; }
 
 @media (max-width: 440px) { .logo span { display: none; } }
 .start { background: var(--accent-soft); border: 1px solid #f8d3c8; border-radius: 12px; padding: 10px 14px; color: var(--accent-dark); font-size: 15px; max-width: 460px; margin: 18px 0 0; }
+
+/* Stadtseiten */
+.bc { font-size: 14px; color: var(--muted, #5C5C5C); margin-bottom: 8px; }
+.bc a { color: inherit; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 20px 0 8px; max-width: 560px; }
+.stat { background: #fff; border: 1px solid #E8E4DE; border-radius: 14px; padding: 14px 8px; text-align: center; }
+.stat b { display: block; font-size: 26px; color: #CF3A1E; }
+.stat span { font-size: 13px; color: #5C5C5C; }
+.upd { font-size: 13px; color: #5C5C5C; margin-bottom: 16px; }
+.rows { list-style: none; padding: 0; margin: 12px 0 0; }
+.rows li b { white-space: nowrap; }
+.rows li { display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid #E8E4DE; }
+.mt { margin-top: 32px; }
+.note { margin-top: 14px; color: #5C5C5C; }
+.cities a { display: inline-block; margin: 4px 6px 4px 0; padding: 7px 13px; border: 1px solid #CFC8BE; border-radius: 18px; font-size: 14px; text-decoration: none; color: #1A1A1A; }
+@media (max-width: 820px) { .stat b { font-size: 20px; } }
