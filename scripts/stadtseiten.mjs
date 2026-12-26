@@ -104,8 +104,8 @@ const foot = `</main>
 `;
 
 const badges = `<div class="badges">
-      <a class="store" aria-disabled="true" role="link"><span><small>Bald im</small>App Store</span></a>
-      <a class="store" aria-disabled="true" role="link"><span><small>Bald bei</small>Google Play</span></a>
+      <a class="store" href="https://apps.apple.com/at/app/id6849476230" rel="noopener"><span><small>Laden im</small>App Store</span></a>
+      <span class="android">Android-Version folgt in Kürze</span>
     </div>`;
 
 function page(c, s, today) {
@@ -117,8 +117,8 @@ function page(c, s, today) {
   const coopN = s.coop_count ?? s.coops.length;
   const title = n ? `Genossenschaftswohnung ${name} – ${n} freie Wohnungen | Wohnungsalarm` : `Genossenschaftswohnung ${name} | Wohnungsalarm`;
   const desc = n
-    ? `Aktuell ${nTxt} in ${name} und Umgebung${s.median_miete ? `, mittlere Miete ${eur(s.median_miete)}` : ''}. Täglich aktualisiert – neue Wohnungen sofort aufs Handy mit Wohnungsalarm.`
-    : `Genossenschaftswohnungen in ${name}: Mit Wohnungsalarm bekommst du jede neue freie Wohnung gemeinnütziger Bauträger sofort aufs Handy.`;
+    ? `Aktuell ${nTxt} in ${name} und Umgebung${s.median_miete ? `, mittlere Miete ${eur(s.median_miete)}` : ''}. Täglich aktualisiert – Wohnungsalarm meldet neue Wohnungen per Push.`
+    : `Genossenschaftswohnungen in ${name}: Mit Wohnungsalarm meldet dir Wohnungsalarm jede neue freie Wohnung gemeinnütziger Bauträger per Push.`;
   const near = CITIES.filter((x) => x !== c).sort((a, b) => km(c, a) - km(c, b)).slice(0, 6);
   const tiles = [
     [n, n === 1 ? 'freie Wohnung' : 'freie Wohnungen'],
@@ -137,7 +137,7 @@ function page(c, s, today) {
       n
         ? `Aktuell <strong>${nTxt}</strong> in ${esc(name)} und Umgebung (${c[4]} km) von ${coopN} gemeinnützigen Bauträger${coopN === 1 ? '' : 'n'} – automatisch geprüft.`
         : `Gerade ist in ${esc(name)} keine Genossenschaftswohnung frei. Das ändert sich oft schnell.`
-    } Mit der App bekommst du jede neue passende Wohnung sofort aufs Handy.</p>
+    } Die App meldet sich per Push, sobald hier etwas Passendes frei wird.</p>
     <div class="stats">${tiles.map(([v, l]) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`).join('')}</div>
     <p class="upd">Stand: ${today} · wird täglich aktualisiert</p>
     ${badges}
