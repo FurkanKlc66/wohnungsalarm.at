@@ -151,3 +151,9 @@ footer p { margin: 0; }
 .cities a { display: inline-block; margin: 4px 6px 4px 0; padding: 7px 13px; border: 1px solid #CFC8BE; border-radius: 18px; font-size: 14px; text-decoration: none; color: #1A1A1A; }
 @media (max-width: 820px) { .stat b { font-size: 20px; } }
 .android { display: inline-flex; align-items: center; font-size: 14px; color: var(--muted); }
+/* Hero mit echtem App-Screenshot links, Text rechts */
+.hero-shot .wrap { grid-template-columns: 0.8fr 1.2fr; }
+.hero-shot .shot { order: -1; margin: 0; text-align: center; }
+.hero-shot .shot img { width: 100%; max-width: 300px; height: auto; border-radius: 36px; box-shadow: 0 24px 60px rgba(0,0,0,0.18); }
+.hero-shot .shot figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
+@media (max-width: 860px) { .hero-shot .wrap { grid-template-columns: 1fr; } .hero-shot .shot { order: 2; } }
